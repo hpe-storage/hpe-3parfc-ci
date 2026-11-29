@@ -1,0 +1,3 @@
+2026-11-29 15:38:59.136 | stack.sh log /tmp/devstack_logs/devstacklog.txt.2026-11-29-153858
+2026-11-29 15:39:17.630 | Installing package prerequisites
+2026-11-29 15:49:55.180 | Starting RabbitMQ
